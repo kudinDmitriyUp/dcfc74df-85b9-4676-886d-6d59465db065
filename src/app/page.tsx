@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import NavbarStyleMinimal from '@/components/navbar/NavbarStyleMinimal';
@@ -93,8 +93,7 @@ export default function CafePage() {
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_32SgGlSmvaVv2SYOkECykbr8Q49/uploaded-1765549630217-4vo1sdil.jpg",
               imageAlt: "Rich espresso blend",
               button: {
-                text: "Order Now",
-                id: "order-1"
+                text: "Order Now"
               }
             },
             {
@@ -102,8 +101,7 @@ export default function CafePage() {
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_32SgGlSmvaVv2SYOkECykbr8Q49/uploaded-1765549631233-2ogg2kjc.jpg",
               imageAlt: "Creamy cappuccino",
               button: {
-                text: "Order Now",
-                id: "order-2"
+                text: "Order Now"
               }
             },
             {
@@ -111,8 +109,7 @@ export default function CafePage() {
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_32SgGlSmvaVv2SYOkECykbr8Q49/uploaded-1765549632193-brpsgtrn.jpg",
               imageAlt: "Traditional Ukrainian preparation",
               button: {
-                text: "Order Now",
-                id: "order-3"
+                text: "Order Now"
               }
             }
           ]}
